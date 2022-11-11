@@ -25,3 +25,4 @@ De esta manera se puede descargar otro software de AutoDesk que estén interesad
 ## Paso 12 : Descargamos el programa e instalamos 
 ![image](https://user-images.githubusercontent.com/45111497/201388514-218a68fc-9c34-42da-80b6-626e376f6ebf.png)
 ## Paso 13 : El programa esta listo para su uso, para empezar a realizar piezas , seguir los siguientes tutoriales. 👍 
+![image](https://user-images.githubusercontent.com/45111497/201389125-2beddbe5-489a-4f96-862d-96f4df7ff82e.png)
